@@ -1,0 +1,1 @@
+Algumas informações importantes para o andar do projeto.
